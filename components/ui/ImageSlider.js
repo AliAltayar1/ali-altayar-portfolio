@@ -1,13 +1,17 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 
+const SWIPE_THRESHOLD = 50;
+
 export default function ImageSlider({ images, alt = "Project screenshot" }) {
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(0);
+  const touchStartX = useRef(0);
+  const touchEndX = useRef(0);
 
   const paginate = useCallback(
     (newDirection) => {
@@ -20,6 +24,22 @@ export default function ImageSlider({ images, alt = "Project screenshot" }) {
     },
     [images.length],
   );
+
+  const handleTouchStart = (e) => {
+    touchStartX.current = e.touches[0].clientX;
+    touchEndX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchMove = (e) => {
+    touchEndX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = () => {
+    const diff = touchStartX.current - touchEndX.current;
+    if (Math.abs(diff) > SWIPE_THRESHOLD) {
+      paginate(diff > 0 ? 1 : -1);
+    }
+  };
 
   if (!images || images.length === 0) return null;
   if (images.length === 1) {
@@ -38,7 +58,7 @@ export default function ImageSlider({ images, alt = "Project screenshot" }) {
 
   const variants = {
     enter: (dir) => ({
-      x: dir > 0 ? 300 : -300,
+      x: dir > 0 ? "40%" : "-40%",
       opacity: 0,
     }),
     center: {
@@ -46,13 +66,18 @@ export default function ImageSlider({ images, alt = "Project screenshot" }) {
       opacity: 1,
     },
     exit: (dir) => ({
-      x: dir > 0 ? -300 : 300,
+      x: dir > 0 ? "-40%" : "40%",
       opacity: 0,
     }),
   };
 
   return (
-    <div className="relative w-full aspect-video rounded-xl overflow-hidden group">
+    <div
+      className="relative w-full aspect-video rounded-xl overflow-hidden group touch-pan-y"
+      onTouchStart={handleTouchStart}
+      onTouchMove={handleTouchMove}
+      onTouchEnd={handleTouchEnd}
+    >
       <AnimatePresence initial={false} custom={direction} mode="wait">
         <motion.div
           key={current}
@@ -61,7 +86,7 @@ export default function ImageSlider({ images, alt = "Project screenshot" }) {
           initial="enter"
           animate="center"
           exit="exit"
-          transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
+          transition={{ duration: 0.35, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="absolute inset-0"
         >
           <Image
@@ -70,6 +95,7 @@ export default function ImageSlider({ images, alt = "Project screenshot" }) {
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 50vw"
+            draggable={false}
           />
         </motion.div>
       </AnimatePresence>
