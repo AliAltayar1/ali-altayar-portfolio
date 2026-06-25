@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Ali Altayar — Portfolio",
+    "description": "Premium portfolio showcasing full-stack development, cloud infrastructure, and cutting-edge web experiences."
+  },
+  "nav": {
+    "home": "Home",
+    "stack": "Stack",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Ali Altayar",
+    "title1": "Information Technology",
+    "title2": "Engineer",
+    "title3": "& Front-End Developer",
+    "description": "I craft high-performance digital experiences that bridge the gap between elegant design and robust engineering. Specializing in scalable web applications, cloud architecture, and AI-powered solutions.",
+    "cta_projects": "View Projects",
+    "cta_contact": "Contact Me"
+  },
+  "stack": {
+    "title": "Tech Stack",
+    "subtitle": "Technologies I use to bring ideas to life",
+    "cat_frontend": "Front-End",
+    "cat_backend": "Have Knowledge in Back-End",
+    "cat_cloud": "Cloud & Infrastructure",
+    "cat_tools": "Tools & AI"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Selected work that showcases craft and impact",
+    "view_live": "View Live",
+    "view_case": "View Case Study",
+    "project1": {
+      "title": "Restaurant Menu SaaS",
+      "subtitle": "Multi-Tenant MVP",
+      "description": "A comprehensive SaaS platform enabling restaurants to create and manage QR-powered digital menus. Features multi-tenant architecture with complete tenant separation, an intuitive admin dashboard, and fully responsive design across all devices.",
+      "tag": "SaaS • Multi-Tenant"
+    },
+    "project2": {
+      "title": "The Hook",
+      "subtitle": "Live Production Web App",
+      "description": "A real-time production workflow application built for scalability and performance. Features live data updates, production pipeline management, and a robust architecture designed to handle high-throughput operations seamlessly.",
+      "tag": "Production • Real-Time"
+    },
+    "project3": {
+      "title": "Khair Jalees — Library Management System",
+      "subtitle": "Full-Stack Next.js 15 Application",
+      "description": "A comprehensive full-stack Library Management System built with Next.js 15 and React 19. Covers the complete book borrowing lifecycle — browsing, borrowing, favoriting, reservations and waitlists for unavailable titles, return requests, and a 5-star rating system. Features a personalized recommendation engine and an AI-powered literary chatbot (Gemini 2.5 Flash). Includes a dedicated Admin Dashboard with 9 management modules. Built RTL-first with full Arabic support, Framer Motion animations, and Recharts data visualizations.",
+      "tag": "Full-Stack • AI-Powered"
+    },
+    "project4": {
+      "title": "Arabic Accounting & Inventory System",
+      "subtitle": "Business Management Dashboard",
+      "description": "A streamlined accounting and inventory management system purpose-built for small to medium businesses. Handles sales, purchases, stock tracking, and core financial management through a clean Arabic-first interface designed for non-technical users — reducing the learning curve and boosting operational efficiency.",
+      "tag": "Dashboard • Accounting"
+    },
+    "project5": {
+      "title": "The Hook — Restaurant Menu",
+      "subtitle": "Arabic-First Digital Menu",
+      "description": "A full-featured Arabic-first restaurant menu web application built with Next.js. Supports a shopping cart system, dual-currency pricing (new & old Syrian Pound), live order bill summary, immersive image carousels, pinch-to-zoom dish photography, size variants, customer item notes, and smart category-based filtering — delivering a seamless digital dining experience.",
+      "tag": "Web App • Restaurant"
+    },
+    "project6": {
+      "title": "Elite Auto Garage",
+      "subtitle": "Professional Portfolio Website",
+      "description": "A polished portfolio website for a professional car garage, showcasing the full range of automotive services, transparent pricing packages, and an elegant visual identity. Built to attract and convert customers through a modern, high-performance web presence.",
+      "tag": "Portfolio • Business"
+    },
+    "project7": {
+      "title": "Brew & Bean Coffee Shop",
+      "subtitle": "Specialty Coffee Portfolio",
+      "description": "A visually rich portfolio website for a specialty coffee shop, featuring the brand story, signature menu highlights, ambiance showcase, and contact details — all within a warm, inviting design that reflects the café's unique character and draws in coffee enthusiasts.",
+      "tag": "Portfolio • Branding"
+    },
+    "project8": {
+      "title": "VocabTracker",
+      "subtitle": "English Vocabulary Learning App",
+      "description": "A focused English vocabulary learning and tracking web application. Users can add, categorize, and review vocabulary entries with built-in spaced repetition and quick-recap sessions — making it effortless to expand and retain an ever-growing English lexicon.",
+      "tag": "Web App • Education"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey",
+    "job1": {
+      "title": "Front-End Developer",
+      "company": "Mad Solution",
+      "period": "2024 — 2025",
+      "description": "Leading front-end development for enterprise-grade web applications. Building responsive, performant UIs with React and Next.js, collaborating with cross-functional teams to deliver pixel-perfect designs and seamless user experiences."
+    },
+    "job2": {
+      "title": "Freelance Full-Stack Developer",
+      "company": "Self-Employed",
+      "period": "2022 — Present",
+      "description": "Delivering end-to-end web solutions for diverse clients. From concept to deployment — building custom web applications, SaaS platforms, and API integrations using modern tech stacks and cloud infrastructure."
+    }
+  },
+  "contact": {
+    "title": "Let's Build Something",
+    "title_accent": "Together",
+    "subtitle": "Have a project in mind or want to collaborate? I'd love to hear from you.",
+    "cta": "Get In Touch",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "form_name": "Your Name",
+    "form_name_placeholder": "John Doe",
+    "form_email": "Email Address",
+    "form_email_placeholder": "john@example.com",
+    "form_subject": "Subject",
+    "form_subject_placeholder": "What's this about?",
+    "form_message": "Message",
+    "form_message_placeholder": "Tell me about your project or idea...",
+    "form_submit": "Send Message",
+    "form_sending": "Sending...",
+    "form_success": "Message Sent!",
+    "form_error": "Failed — Try Again",
+    "info_title": "Prefer a direct message?",
+    "info_description": "Feel free to reach out directly via email or connect with me on social media. I typically respond within 24 hours.",
+    "social_title": "Find me on"
+  },
+  "footer": {
+    "copyright": "© 2024 All rights reserved.",
+    "built_with": "Built with passion & precision"
+  }
+}
