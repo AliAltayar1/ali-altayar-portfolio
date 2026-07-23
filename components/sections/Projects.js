@@ -9,6 +9,34 @@ import ImageSlider from "../ui/ImageSlider";
 
 const projects = [
   {
+    id: 19,
+    titleEn: "SaaS Menu — Multi-Tenant QR Ordering Platform",
+    titleAr: "منصة المنيو — نظام مطاعم متعدد المستأجرين وباركود QR",
+    descEn:
+      "A comprehensive multi-tenant B2B SaaS platform for restaurants and cafes built with Next.js 16 and React 19. Enables business owners to digitize their menus with dynamic custom branding, custom primary color themes, logo uploads, and automated table-specific QR code generation. Features a mobile-optimized customer ordering experience supporting item variants, required option groups, dietary badges, calorie indicators, and one-click WhatsApp order dispatching. Built RTL-first with full Arabic and English bilingual support (i18next). Includes a powerful Admin Dashboard with real-time kitchen order management, live status updates (Received, Preparing, Ready, Completed), and interactive sales analytics visualizers powered by Recharts.",
+    descAr:
+      "منصة ساس (SaaS) متكاملة ومتعددة المستأجرين للمطاعم والمقاهي مبنية بـ Next.js 16 وReact 19. تمكّن أصحاب الأعمال من رقمنة قوائم الطعام بهوية بصرية مخصصة، وشعار، وألوان عامة مخصصة لكل مطعم، مع توليد آلي لرموز QR الخاصة بالطاولات. توفر تجربة طلب سلسة عبر الجوال تدعم خيارات الأطباق وتنوع الإضافات والشارات الغذائية وتتبع السعرات الحرارية، مع إمكانية إرسال الطلبات مباشرة عبر الواتساب. مبنية بدعم RTL عربي كامل ولغتين (i18next). تضم المنصة لوحة تحكم إدارية متقدمة لإدارة طلبات المطبخ فورياً (تم الاستلام، قيد التحضير، جاهز، مكتمل) وتصورات بيانية تفاعلية للمبيعات مدعومة بـ Recharts.",
+    tagEn: "Full-Stack • Multi-Tenant SaaS",
+    tagAr: "تطبيق متكامل • ساس متعدد المستأجرين",
+    subtitleEn: "Full-Stack Next.js 16 Application",
+    subtitleAr: "تطبيق متكامل بـ Next.js 16",
+    category: "fullstack",
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "Tailwind CSS",
+      "Supabase",
+      "i18next",
+      "Recharts",
+      "Shadcn UI",
+    ],
+    images: ["/menusaas2.png", "/menusaas.png"],
+    liveUrl: "https://menuora.me/",
+    color: "#F97316",
+    type: "web",
+  },
+
+  {
     id: 8,
     titleEn: "Khair Jalees — Library Management System",
     titleAr: "خير جليس — نظام إدارة المكتبة",
