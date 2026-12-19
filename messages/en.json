@@ -1,129 +1,165 @@
 {
   "meta": {
-    "title": "Ali Altayar — Portfolio",
-    "description": "Premium portfolio showcasing full-stack development, cloud infrastructure, and cutting-edge web experiences."
+    "role": "IT engineer and front-end developer",
+    "description": "I’m an IT engineer and front-end developer. I build products in Arabic and English that feel natural in both directions."
   },
   "nav": {
-    "home": "Home",
-    "stack": "Stack",
-    "projects": "Projects",
-    "experience": "Experience",
-    "contact": "Contact"
+    "label": "Main",
+    "work": "Work",
+    "more": "More projects",
+    "path": "Experience",
+    "contact": "Contact",
+    "switchTo": "العربية"
   },
   "hero": {
-    "greeting": "Hello, I'm",
     "name": "Ali Altayar",
-    "title1": "Information Technology",
-    "title2": "Engineer",
-    "title3": "& Front-End Developer",
-    "description": "I craft high-performance digital experiences that bridge the gap between elegant design and robust engineering. Specializing in scalable web applications, cloud architecture, and AI-powered solutions.",
-    "cta_projects": "View Projects",
-    "cta_contact": "Contact Me"
+    "nameOther": "علي الطيار",
+    "intro": "I’m an IT engineer and front-end developer. I build products in Arabic and English that feel natural in both directions.",
+    "seeWork": "See my work",
+    "writeMe": "Write to me"
   },
-  "stack": {
-    "title": "Tech Stack",
-    "subtitle": "Technologies I use to bring ideas to life",
-    "cat_frontend": "Front-End",
-    "cat_backend": "Have Knowledge in Back-End",
-    "cat_cloud": "Cloud & Infrastructure",
-    "cat_tools": "Tools & AI"
+  "asas": {
+    "name": "Asas School",
+    "text": "The system a real school runs on. Thirteen modules sit in one place, and permissions decide what each member of staff sees.",
+    "pickRole": "Choose a role to see its main tasks",
+    "used": "In use at National Asas Schools",
+    "private": "A private system for school staff, so there is no public link.",
+    "roles": {
+      "admin": {
+        "label": "Administration",
+        "text": "Opens on school-wide statistics, then manages accounts, the academic structure and the audit log."
+      },
+      "secretariat": {
+        "label": "Secretariat",
+        "text": "Registers students, imports whole lists from Excel and records payments."
+      },
+      "supervisor": {
+        "label": "Supervision",
+        "text": "Follows attendance and grade approvals, and keeps behaviour notes."
+      },
+      "teacher": {
+        "label": "Teaching",
+        "text": "Sees only their own classes, enters grades and sets daily homework."
+      },
+      "accountant": {
+        "label": "Accounting",
+        "text": "Goes straight to fees and finance after signing in."
+      }
+    },
+    "modules": {
+      "users": "Accounts and staff",
+      "attendance": "Attendance",
+      "teachers": "Teaching assignments",
+      "students": "Students",
+      "academics": "Academic structure",
+      "grades": "Grades",
+      "homework": "Homework",
+      "behaviour": "Behaviour notes",
+      "news": "Announcements",
+      "requests": "Parent requests",
+      "visits": "Parent appointments",
+      "finance": "Fees and finance",
+      "audit": "Audit log"
+    }
   },
-  "projects": {
-    "title": "Featured Projects",
-    "subtitle": "Selected work that showcases craft and impact",
-    "view_live": "View Live",
-    "view_case": "View Case Study",
-    "project1": {
-      "title": "Restaurant Menu SaaS",
-      "subtitle": "Multi-Tenant MVP",
-      "description": "A comprehensive SaaS platform enabling restaurants to create and manage QR-powered digital menus. Features multi-tenant architecture with complete tenant separation, an intuitive admin dashboard, and fully responsive design across all devices.",
-      "tag": "SaaS • Multi-Tenant"
+  "selected": {
+    "menuora": {
+      "name": "Menuora",
+      "text": "Digital menus for restaurants and cafés. Each venue gets its own branding, a QR code for every table and a live kitchen board. Customers send their order by WhatsApp.",
+      "alt": "Menuora home page with a phone showing a restaurant menu",
+      "link": "Visit menuora.me"
     },
-    "project2": {
-      "title": "The Hook",
-      "subtitle": "Live Production Web App",
-      "description": "A real-time production workflow application built for scalability and performance. Features live data updates, production pipeline management, and a robust architecture designed to handle high-throughput operations seamlessly.",
-      "tag": "Production • Real-Time"
+    "al-hakim": {
+      "name": "Al-Hakim",
+      "text": "Clinic management for dentists. Appointments, patient files, invoices in two currencies and WhatsApp reminders sit in one place, and it all runs on the clinic’s own computer without internet.",
+      "alt": "Al-Hakim’s daily screen with today’s appointments, the waiting room and reminders, filled with demo data",
+      "chart": "The dental chart draws every tooth in its real shape. The dentist picks one and records its fillings, crowns and root canals.",
+      "chartAlt": "Al-Hakim’s dental chart with the upper teeth, some marked with crowns and root canals"
     },
-    "project3": {
-      "title": "Khair Jalees — Library Management System",
-      "subtitle": "Full-Stack Next.js 15 Application",
-      "description": "A comprehensive full-stack Library Management System built with Next.js 15 and React 19. Covers the complete book borrowing lifecycle — browsing, borrowing, favoriting, reservations and waitlists for unavailable titles, return requests, and a 5-star rating system. Features a personalized recommendation engine and an AI-powered literary chatbot (Gemini 2.5 Flash). Includes a dedicated Admin Dashboard with 9 management modules. Built RTL-first with full Arabic support, Framer Motion animations, and Recharts data visualizations.",
-      "tag": "Full-Stack • AI-Powered"
-    },
-    "project4": {
-      "title": "Arabic Accounting & Inventory System",
-      "subtitle": "Business Management Dashboard",
-      "description": "A streamlined accounting and inventory management system purpose-built for small to medium businesses. Handles sales, purchases, stock tracking, and core financial management through a clean Arabic-first interface designed for non-technical users — reducing the learning curve and boosting operational efficiency.",
-      "tag": "Dashboard • Accounting"
-    },
-    "project5": {
-      "title": "The Hook — Restaurant Menu",
-      "subtitle": "Arabic-First Digital Menu",
-      "description": "A full-featured Arabic-first restaurant menu web application built with Next.js. Supports a shopping cart system, dual-currency pricing (new & old Syrian Pound), live order bill summary, immersive image carousels, pinch-to-zoom dish photography, size variants, customer item notes, and smart category-based filtering — delivering a seamless digital dining experience.",
-      "tag": "Web App • Restaurant"
-    },
-    "project6": {
-      "title": "Elite Auto Garage",
-      "subtitle": "Professional Portfolio Website",
-      "description": "A polished portfolio website for a professional car garage, showcasing the full range of automotive services, transparent pricing packages, and an elegant visual identity. Built to attract and convert customers through a modern, high-performance web presence.",
-      "tag": "Portfolio • Business"
-    },
-    "project7": {
-      "title": "Brew & Bean Coffee Shop",
-      "subtitle": "Specialty Coffee Portfolio",
-      "description": "A visually rich portfolio website for a specialty coffee shop, featuring the brand story, signature menu highlights, ambiance showcase, and contact details — all within a warm, inviting design that reflects the café's unique character and draws in coffee enthusiasts.",
-      "tag": "Portfolio • Branding"
-    },
-    "project8": {
-      "title": "VocabTracker",
-      "subtitle": "English Vocabulary Learning App",
-      "description": "A focused English vocabulary learning and tracking web application. Users can add, categorize, and review vocabulary entries with built-in spaced repetition and quick-recap sessions — making it effortless to expand and retain an ever-growing English lexicon.",
-      "tag": "Web App • Education"
+    "khair": {
+      "name": "Khair Jalees",
+      "text": "A library system that covers borrowing, reservations, waitlists and returns. Its reading assistant checks the live catalogue and only recommends books that are in stock.",
+      "alt": "Khair Jalees home page in Arabic with a golden book cover"
+    }
+  },
+  "more": {
+    "title": "More projects",
+    "link": "Visit the site",
+    "projects": {
+      "mow": {
+        "name": "Ministry of Endowments digital library",
+        "kind": "Digital library",
+        "text": "An Arabic-first reading platform for manuscripts, books and studies, designed around the ministry’s own green and gold."
+      },
+      "hook": {
+        "name": "The Hook",
+        "kind": "Restaurant menu",
+        "text": "An Arabic menu with a cart, prices in old and new Syrian pounds, and dish photos you can zoom."
+      },
+      "acc": {
+        "name": "Arabic accounting and inventory",
+        "kind": "Business dashboard",
+        "text": "Sales, purchases and stock for small businesses, written for people who aren’t accountants."
+      },
+      "perfume": {
+        "name": "Perfume store",
+        "kind": "Online store",
+        "text": "A store that calculates prices on the server, locks stock during checkout and takes orders by WhatsApp."
+      },
+      "garage": {
+        "name": "Elite Auto Garage",
+        "kind": "Business website",
+        "text": "A garage website with its services, price packages and a quote form."
+      },
+      "coffee": {
+        "name": "Brew & Bean",
+        "kind": "Coffee shop website",
+        "text": "A coffee shop menu that visitors can search and filter."
+      },
+      "vocab": {
+        "name": "VocabTracker",
+        "kind": "Learning app",
+        "text": "Save English words with their meanings and examples, then review them in short sessions."
+      }
     }
   },
   "experience": {
     "title": "Experience",
-    "subtitle": "My professional journey",
-    "job1": {
-      "title": "Front-End Developer",
-      "company": "Mad Solution",
-      "period": "2024 — 2025",
-      "description": "Leading front-end development for enterprise-grade web applications. Building responsive, performant UIs with React and Next.js, collaborating with cross-functional teams to deliver pixel-perfect designs and seamless user experiences."
+    "freelance": {
+      "title": "Freelance full-stack developer",
+      "when": "2022 to present",
+      "text": "Custom web apps, SaaS platforms and API integrations, from the first idea to launch."
     },
-    "job2": {
-      "title": "Freelance Full-Stack Developer",
-      "company": "Self-Employed",
-      "period": "2022 — Present",
-      "description": "Delivering end-to-end web solutions for diverse clients. From concept to deployment — building custom web applications, SaaS platforms, and API integrations using modern tech stacks and cloud infrastructure."
+    "mad": {
+      "title": "Front-end developer, Mad Solution",
+      "when": "2024 to 2025",
+      "text": "Responsive interfaces for enterprise web applications, built with React and Next.js."
+    }
+  },
+  "tools": {
+    "title": "Tools I use",
+    "interfaces": {
+      "label": "Interfaces",
+      "list": "React, Next.js, TypeScript, Tailwind CSS, Framer Motion"
+    },
+    "services": {
+      "label": "Data and services",
+      "list": "Node.js, REST APIs, Supabase, MongoDB"
+    },
+    "hosting": {
+      "label": "Hosting",
+      "list": "AWS EC2 and S3, Vercel, Linux, PM2"
     }
   },
   "contact": {
-    "title": "Let's Build Something",
-    "title_accent": "Together",
-    "subtitle": "Have a project in mind or want to collaborate? I'd love to hear from you.",
-    "cta": "Get In Touch",
-    "email": "Email",
-    "linkedin": "LinkedIn",
+    "title": "Tell me what you’re building",
+    "text": "Email is the quickest way to reach me.",
+    "email": "ali.altayar.developer@gmail.com",
     "github": "GitHub",
-    "form_name": "Your Name",
-    "form_name_placeholder": "John Doe",
-    "form_email": "Email Address",
-    "form_email_placeholder": "john@example.com",
-    "form_subject": "Subject",
-    "form_subject_placeholder": "What's this about?",
-    "form_message": "Message",
-    "form_message_placeholder": "Tell me about your project or idea...",
-    "form_submit": "Send Message",
-    "form_sending": "Sending...",
-    "form_success": "Message Sent!",
-    "form_error": "Failed — Try Again",
-    "info_title": "Prefer a direct message?",
-    "info_description": "Feel free to reach out directly via email or connect with me on social media. I typically respond within 24 hours.",
-    "social_title": "Find me on"
+    "linkedin": "LinkedIn"
   },
-  "footer": {
-    "copyright": "© 2024 All rights reserved.",
-    "built_with": "Built with passion & precision"
+  "notFound": {
+    "title": "Page not found",
+    "home": "Back to home"
   }
 }
