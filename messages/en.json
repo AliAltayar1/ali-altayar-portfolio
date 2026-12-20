@@ -1,7 +1,7 @@
 {
   "meta": {
-    "role": "IT engineer and front-end developer",
-    "description": "I’m an IT engineer and front-end developer. I build products in Arabic and English that feel natural in both directions."
+    "role": "Software engineer specialising in web applications",
+    "description": "Ali Altayar is a software engineer specialising in web applications and business systems, from requirements and databases to interfaces and launch."
   },
   "nav": {
     "label": "Main",
@@ -14,13 +14,14 @@
   "hero": {
     "name": "Ali Altayar",
     "nameOther": "علي الطيار",
-    "intro": "I’m an IT engineer and front-end developer. I build products in Arabic and English that feel natural in both directions.",
+    "intro": "I’m a software engineer specialising in web applications and business systems. I turn what a company needs into a working product, from requirements and database design to the interface, launch and support.",
     "seeWork": "See my work",
-    "writeMe": "Write to me"
+    "writeMe": "Write to me",
+    "about": "Information technology engineering graduate (2026), ranked fourth in my class. Freelancing since 2023 and based in Al Ain, UAE."
   },
   "asas": {
     "name": "Asas School",
-    "text": "The system a real school runs on. Thirteen modules sit in one place, and permissions decide what each member of staff sees.",
+    "text": "A complete school management system. I built its entire front end. Students, attendance, grades and finance sit in thirteen modules, and each member of staff sees only what their permissions allow.",
     "pickRole": "Choose a role to see its main tasks",
     "used": "In use at National Asas Schools",
     "private": "A private system for school staff, so there is no public link.",
@@ -65,21 +66,88 @@
   "selected": {
     "menuora": {
       "name": "Menuora",
-      "text": "Digital menus for restaurants and cafés. Each venue gets its own branding, a QR code for every table and a live kitchen board. Customers send their order by WhatsApp.",
+      "text": "An Arabic and English SaaS platform for digital menus, which I took from idea to launch. Each restaurant runs its menu and orders from its own dashboard. Two businesses use it today.",
       "alt": "Menuora home page with a phone showing a restaurant menu",
-      "link": "Visit menuora.me"
+      "link": "Visit menuora.me",
+      "points": [
+        "Separate branding for each venue and a QR code for every table",
+        "Orders reach the dashboard the moment they are sent",
+        "Item options, extras and promotional banners",
+        "Statistics on orders and menu items"
+      ]
     },
     "al-hakim": {
       "name": "Al-Hakim",
-      "text": "Clinic management for dentists. Appointments, patient files, invoices in two currencies and WhatsApp reminders sit in one place, and it all runs on the clinic’s own computer without internet.",
+      "text": "A complete management system for dental clinics, which I built from the database to the Windows installer. It runs on the clinic’s own computer without internet, so patient data stays in the clinic.",
       "alt": "Al-Hakim’s daily screen with today’s appointments, the waiting room and reminders, filled with demo data",
       "chart": "The dental chart draws every tooth in its real shape. The dentist picks one and records its fillings, crowns and root canals.",
-      "chartAlt": "Al-Hakim’s dental chart with the upper teeth, some marked with crowns and root canals"
+      "chartAlt": "Al-Hakim’s dental chart with the upper teeth, some marked with crowns and root canals",
+      "instagram": "Al-Hakim on Instagram",
+      "featuresTitle": "What it does for the dentist",
+      "features": [
+        [
+          "Appointments",
+          "A day, week and month calendar with drag and drop, double-booking protection and a waiting list."
+        ],
+        [
+          "Dental chart",
+          "Permanent and primary teeth, records for each tooth surface, and several conditions on one tooth."
+        ],
+        [
+          "Treatment plans",
+          "Phases and priced alternatives that the patient can compare before agreeing."
+        ],
+        [
+          "Invoices and debts",
+          "Invoices and part payments in Syrian pounds and dollars. Each payment keeps its exchange rate."
+        ],
+        [
+          "Patient file",
+          "Medical history, allergy alerts, visits and X-rays in a single record."
+        ],
+        [
+          "Prescriptions and consent",
+          "Prescriptions ready to print, and consent forms the patient signs on screen."
+        ],
+        [
+          "WhatsApp reminders",
+          "Messages filled in with the patient’s name and appointment, sent in one click from the clinic’s account."
+        ],
+        [
+          "Reports",
+          "Income, expenses, debts and appointments, with Excel and PDF export."
+        ],
+        [
+          "Protection",
+          "Encrypted daily backups, a screen lock and a separate PIN for finance."
+        ]
+      ],
+      "shots": {
+        "calendar": {
+          "alt": "Al-Hakim’s weekly appointment calendar with a booking form",
+          "caption": "The week at a glance, with a colour for each visit type"
+        },
+        "patient": {
+          "alt": "A patient file in Al-Hakim with the dental chart and a tooth record",
+          "caption": "A patient file, recording one tooth"
+        },
+        "invoice": {
+          "alt": "An Al-Hakim invoice in dollars paid in Syrian pounds",
+          "caption": "A dollar invoice paid in Syrian pounds"
+        }
+      }
     },
     "khair": {
       "name": "Khair Jalees",
-      "text": "A library system that covers borrowing, reservations, waitlists and returns. Its reading assistant checks the live catalogue and only recommends books that are in stock.",
-      "alt": "Khair Jalees home page in Arabic with a golden book cover"
+      "text": "A library management system that covers a book’s whole journey, from search and reservation to borrowing and return. Its AI reading assistant checks the library’s catalogue and suggests books that are available.",
+      "alt": "Khair Jalees home page in Arabic with a golden book cover",
+      "points": [
+        "Borrowing, reservations, waitlists and return requests",
+        "An admin dashboard for books, authors, users and activities",
+        "Statistics on categories and the most borrowed books",
+        "An assistant built on Gemini and connected to the catalogue"
+      ],
+      "dashboardAlt": "Khair Jalees admin dashboard with book, user and borrowing statistics"
     }
   },
   "more": {
@@ -87,79 +155,129 @@
     "link": "Visit the site",
     "projects": {
       "mow": {
-        "name": "Ministry of Endowments digital library",
-        "kind": "Digital library",
-        "text": "An Arabic-first reading platform for manuscripts, books and studies, designed around the ministry’s own green and gold."
+        "name": "Syrian Ministry of Endowments digital library",
+        "kind": "Government platform",
+        "text": "A digital platform for manuscripts, books and studies. I built the front end around the ministry’s official identity, with a public site for readers and an internal dashboard for staff.",
+        "points": [
+          "A book catalogue with search, filters and favourites",
+          "Borrowing requests across several libraries",
+          "Management of books, authors, categories and users",
+          "Statistics shown as charts"
+        ],
+        "alt": "Home page of the Syrian Ministry of Endowments digital library"
       },
       "hook": {
         "name": "The Hook",
         "kind": "Restaurant menu",
-        "text": "An Arabic menu with a cart, prices in old and new Syrian pounds, and dish photos you can zoom."
+        "text": "A digital restaurant menu with a cart, prices in old and new Syrian pounds, dish photos you can zoom and a location page."
       },
       "acc": {
-        "name": "Arabic accounting and inventory",
-        "kind": "Business dashboard",
-        "text": "Sales, purchases and stock for small businesses, written for people who aren’t accountants."
+        "name": "Accounting and inventory system",
+        "kind": "Business system",
+        "text": "An Arabic accounting and inventory system for small businesses. It covers point of sale, purchase and sales bills, products and reports, in words that people who aren’t accountants understand."
       },
       "perfume": {
-        "name": "Perfume store",
-        "kind": "Online store",
-        "text": "A store that calculates prices on the server, locks stock during checkout and takes orders by WhatsApp."
+        "name": "Perfume and personal care store",
+        "kind": "Online store back end",
+        "text": "The back end of a perfume and personal care store, covering accounts, products, offers and orders, with documentation for every API endpoint.",
+        "points": [
+          "Prices and discounts are calculated only on the server",
+          "Stock is locked during checkout, so an item can’t be sold twice",
+          "Images are resized and compressed to WebP automatically",
+          "Cash on delivery and WhatsApp orders"
+        ],
+        "alt": "API documentation for the perfume store"
       },
       "garage": {
-        "name": "Elite Auto Garage",
+        "name": "Abu Ali Car Service",
         "kind": "Business website",
-        "text": "A garage website with its services, price packages and a quote form."
+        "text": "A website for a car repair business in the UAE, designed to turn visitors into customers through a quote request form.",
+        "points": [
+          "Services and three price packages",
+          "A quote form that checks the details entered",
+          "Responsive pages prepared for search engines"
+        ],
+        "alt": "Abu Ali Car Service home page with a quote request form"
       },
       "coffee": {
         "name": "Brew & Bean",
         "kind": "Coffee shop website",
-        "text": "A coffee shop menu that visitors can search and filter."
+        "text": "A coffee shop website with a searchable, filterable menu and pages for information, contact and location."
       },
       "vocab": {
         "name": "VocabTracker",
         "kind": "Learning app",
-        "text": "Save English words with their meanings and examples, then review them in short sessions."
+        "text": "An app for saving English words with their meanings and examples, then reviewing them in short sessions. The data stays on the user’s device."
       }
-    }
+    },
+    "stack": "Built with"
   },
   "experience": {
     "title": "Experience",
-    "freelance": {
-      "title": "Freelance full-stack developer",
-      "when": "2022 to present",
-      "text": "Custom web apps, SaaS platforms and API integrations, from the first idea to launch."
-    },
-    "mad": {
-      "title": "Front-end developer, Mad Solution",
-      "when": "2024 to 2025",
-      "text": "Responsive interfaces for enterprise web applications, built with React and Next.js."
-    }
+    "jobs": [
+      {
+        "title": "Freelance full-stack developer",
+        "when": "January 2023 to present",
+        "text": "I build web applications from first idea to production. I work directly with business owners on requirements, build the interfaces and databases, then deploy and maintain them on Vercel, Linux servers and AWS."
+      },
+      {
+        "title": "Front-end developer intern, Mad Solution",
+        "when": "July to September 2024, Damascus",
+        "text": "I built responsive React and Next.js interfaces from Figma designs, working with senior developers and using Git."
+      },
+      {
+        "title": "Volunteer IT support, Arab Private University for Science and Technology",
+        "when": "October 2023 to June 2026",
+        "text": "I gave students first-line technical support, and set up software and fixed faults on university devices."
+      }
+    ]
   },
   "tools": {
-    "title": "Tools I use",
-    "interfaces": {
-      "label": "Interfaces",
-      "list": "React, Next.js, TypeScript, Tailwind CSS, Framer Motion"
-    },
-    "services": {
-      "label": "Data and services",
-      "list": "Node.js, REST APIs, Supabase, MongoDB"
-    },
-    "hosting": {
-      "label": "Hosting",
-      "list": "AWS EC2 and S3, Vercel, Linux, PM2"
-    }
+    "title": "Technical skills",
+    "groups": [
+      [
+        "Languages",
+        "JavaScript, TypeScript, SQL, HTML, CSS"
+      ],
+      [
+        "Front end",
+        "React, Next.js, Tailwind CSS, Vite, next-intl"
+      ],
+      [
+        "Back end and data",
+        "Node.js, REST APIs, PostgreSQL, MySQL, SQLite, MongoDB, Supabase, Drizzle ORM, Zod"
+      ],
+      [
+        "Testing and tools",
+        "Vitest, Playwright, Git, Figma"
+      ],
+      [
+        "Deployment",
+        "Vercel, Linux, PM2, AWS EC2, AWS S3"
+      ]
+    ]
   },
   "contact": {
     "title": "Tell me what you’re building",
-    "text": "Email is the quickest way to reach me.",
+    "text": "For projects and job opportunities, email me or call me directly.",
     "email": "ali.altayar.developer@gmail.com",
     "github": "GitHub",
-    "linkedin": "LinkedIn"
+    "linkedin": "LinkedIn",
+    "phone": "+971 50 545 1061",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "place": "Al Ain, United Arab Emirates"
   },
   "notFound": {
     "title": "Page not found",
     "home": "Back to home"
+  },
+  "education": {
+    "title": "Education",
+    "degree": "Bachelor of Information and Technology Engineering",
+    "when": "2021 to 2026",
+    "text": "Arab Private University for Science and Technology, Hama, Syria. Ranked fourth in the graduating class, first in third year and second in fourth year.",
+    "languagesTitle": "Languages",
+    "languages": "Arabic (native) and English (advanced)"
   }
 }

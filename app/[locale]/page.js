@@ -46,12 +46,12 @@ export default async function Home({ params }) {
       <section id="more">
         <div className="wrap">
           <h2>{copy.more.title}</h2>
-          <ProjectRows projects={copy.more.projects} link={copy.more.link} />
+          <ProjectRows projects={copy.more.projects} link={copy.more.link} builtWith={copy.more.stack} />
         </div>
         <span data-stop className="rail" />
         <span data-stop className="rail exit" />
       </section>
-      <Experience experience={copy.experience} tools={copy.tools} />
+      <Experience experience={copy.experience} education={copy.education} tools={copy.tools} />
       <Contact contact={copy.contact} />
     </main>
   );

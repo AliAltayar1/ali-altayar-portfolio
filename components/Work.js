@@ -2,6 +2,7 @@ import Image from "next/image";
 import { asas, selectedProjects } from "@/lib/projects";
 import RoleExplorer from "./RoleExplorer";
 import Screenshot from "./Screenshot";
+import { Icon } from "./Icon";
 
 function ProjectStops({ side, last = false }) {
   return (
@@ -24,10 +25,42 @@ function HakimMark() {
   );
 }
 
+function Stack({ items }) {
+  return <p className="stack" dir="ltr" lang="en">{items.join(", ")}</p>;
+}
+
+function HakimDetails({ project, copy }) {
+  return (
+    <div className="details">
+      <h3>{copy.featuresTitle}</h3>
+      <dl className="features">
+        {copy.features.map(([title, text]) => (
+          <div key={title}>
+            <dt>{title}</dt>
+            <dd>{text}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="gallery">
+        {project.shots.map(({ id, ...image }) => (
+          <figure key={id}>
+            <Image
+              {...image}
+              alt={copy.shots[id].alt}
+              sizes="(max-width: 700px) 88vw, (max-width: 1400px) 30vw, 400px"
+            />
+            <figcaption>{copy.shots[id].caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function SelectedProject({ project, copy, imageFirst, last }) {
   const isHakim = project.id === "al-hakim";
   // Two columns plus the 64px gap must fit inside the 88vw content area.
-  const singleColumnMax = isHakim ? 1027 : 845;
+  const singleColumnMax = project.id === "menuora" ? 845 : 1027;
   const screenshot = (
     <Screenshot>
       <Image
@@ -46,12 +79,22 @@ function SelectedProject({ project, copy, imageFirst, last }) {
       <div className="summary">
         <h2>{isHakim && <HakimMark />}{copy.name}</h2>
         <p>{copy.text}</p>
-        <p className="stack" dir="ltr" lang="en">{project.stack.join(", ")}</p>
+        {copy.points && (
+          <ul className="points">
+            {copy.points.map((point) => <li key={point}>{point}</li>)}
+          </ul>
+        )}
+        <Stack items={project.stack} />
         {project.href && <a href={project.href}>{copy.link}</a>}
+        {project.instagram && (
+          <a className="with-icon" href={project.instagram}>
+            <Icon name="instagram" />{copy.instagram}
+          </a>
+        )}
       </div>
       {!imageFirst && screenshot}
       {project.chart && (
-        <figure>
+        <figure className="chart">
           <Image
             {...project.chart}
             alt={copy.chartAlt}
@@ -60,6 +103,16 @@ function SelectedProject({ project, copy, imageFirst, last }) {
           />
           <figcaption>{copy.chart}</figcaption>
         </figure>
+      )}
+      {project.shots && <HakimDetails project={project} copy={copy} />}
+      {project.dashboard && (
+        <div className="wide">
+          <Image
+            {...project.dashboard}
+            alt={copy.dashboardAlt}
+            sizes="(max-width: 1400px) 88vw, 1240px"
+          />
+        </div>
       )}
     </article>
   );
@@ -73,7 +126,10 @@ export default function Work({ flagship, selected }) {
           <ProjectStops side="end" />
           <div className="overview">
             <h2>{flagship.name}</h2>
-            <p>{flagship.text}</p>
+            <div>
+              <p>{flagship.text}</p>
+              <Stack items={asas.stack} />
+            </div>
           </div>
           <RoleExplorer copy={flagship} portal={asas} />
         </article>

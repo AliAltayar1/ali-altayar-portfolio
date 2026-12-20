@@ -34,6 +34,7 @@ export default function Hero({ locale, nav, hero }) {
           <span data-stop />
           <div>
             <p>{hero.intro}</p>
+            <p className="about">{hero.about}</p>
             <div className="actions">
               <a className="primary" href="#work">{hero.seeWork}</a>
               <a href="#contact">{hero.writeMe}</a>
